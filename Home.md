@@ -4,6 +4,6 @@ Welcome to the mine wiki!
 <head>my mine</head>
 <body>
 <h1>basics</h1>
-<p> <welcome to this page dat belongs to me,Howard/p>
+<p> <welcome to this page dat belongs to me,Howard</p>
 </body>
 </html>
